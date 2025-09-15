@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cloud Computing Static Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #ffffff);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #00796b;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      background-color: #004d40;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #b2dfdb;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      color: #00796b;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #00796b;
+      padding-bottom: 5px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .feature-card {
+      background-color: #ffffff;
+      flex: 1 1 45%;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cloud Computing Based Static Website</h1>
+    <p>Hosted on AWS S3 | Project by PG Students</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#advantages">Advantages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>About the Project</h2>
+      <p>
+        This project showcases a static website hosted using cloud computing technologies. The site is built with HTML and CSS and deployed on a cloud storage platform like AWS S3.
+        It demonstrates the efficiency and scalability of cloud infrastructure for hosting static web applications.
+      </p>
+    </section>
+
+    <section id="features">
+      <h2>Key Features</h2>
+      <div class="features">
+        <div class="feature-card">
+          <h3>☁️ Cloud Hosted</h3>
+          <p>Hosted on AWS S3 for high availability and low latency.</p>
+        </div>
+        <div class="feature-card">
+          <h3>⚡ Fast Load</h3>
+          <p>Optimized code and lightweight resources ensure blazing fast speed.</p>
+        </div>
+        <div class="feature-card">
+          <h3>🔒 Secure</h3>
+          <p>Cloud-level security and HTTPS support for safe browsing.</p>
+        </div>
+        <div class="feature-card">
+          <h3>🧩 Modular Code</h3>
+          <p>Well-organized, reusable code structure suitable for future expansion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages">
+      <h2>Cloud Hosting Advantages</h2>
+      <ul>
+        <li>✅ Low cost for static sites</li>
+        <li>✅ Easily scalable to global CDN</li>
+        <li>✅ Zero server maintenance</li>
+        <li>✅ Integration with CI/CD tools</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you have any queries or feedback, reach us at:</p>
+      <p><strong>Email:</strong> pgcloudproject@example.com</p>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Cloud Computing Project. All rights reserved.
+  </footer>
+
+</body>
+</html>
